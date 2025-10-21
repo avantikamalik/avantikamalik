@@ -44,6 +44,7 @@ Backend Frameworks
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
 </p>
 
 Databases
@@ -61,11 +62,19 @@ Tools & Platforms
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
+Data Science & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="matplotlib" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
+</p>
+
 ---
 
 ## 🧩 Frameworks, key data structures & common patterns
 
-I separated frameworks from raw skills and listed the data structures / patterns you typically use with each. Edit or expand any entry to reflect your level or projects.
 
 - React (frontend)
   - Key concepts: Components (tree), Virtual DOM, Props & State, Hooks (useState, useEffect, useMemo), Context API
@@ -73,11 +82,6 @@ I separated frameworks from raw skills and listed the data structures / patterns
   - Patterns: Presentational vs Container components, custom hooks, memoization for performance, lazy loading & code-splitting
   - Example: optimized large-list rendering using virtualization (react-window) + useMemo for derived data
 
-- Node.js + Express (backend)
-  - Key concepts: Event loop, non-blocking I/O, middleware stack, streams
-  - Typical data structures: Buffers/Streams, JSON objects (request/response bodies), Queues (job workers), Maps (in-memory caches)
-  - Patterns: REST APIs, middleware for auth/validation, streaming file uploads, background jobs with queues (Bull/Redis)
-  - Example: stream file processing (pipeline of streams) to avoid high memory usage
 
 - Django (Python web framework)
   - Key concepts: MTV (Model-Template-View), ORM, QuerySets (lazy)
